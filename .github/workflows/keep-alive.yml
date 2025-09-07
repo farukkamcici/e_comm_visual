@@ -3,7 +3,7 @@ name: Advanced Keep Alive Monitor
 on:
   schedule:
     # Run every hour
-    - cron: '*/10 * * * *'
+    - cron: '*/60 * * * *'
   workflow_dispatch:
 
 permissions:
